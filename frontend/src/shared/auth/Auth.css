@@ -1,0 +1,43 @@
+.btn-signin {
+  background-color: black;
+  border: none;
+  border-radius: 8px;
+  height: 50px;
+  width: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.btn-signin-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signin-text {
+  margin-left: 10px;
+}
+
+.signin-font {
+  color: var(--color-text-primary);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.btn-signout {
+  background-color: var(--color-bg-fav-btn);
+  color: var(--color-text-primary);
+  border-radius: 8px;
+  padding: 4px 15px;
+  cursor: pointer;
+}
+
+.signout-text {
+  margin-left: 15px;
+}
+
+.userMenu-wrapper {
+  margin-left: 15px;
+}

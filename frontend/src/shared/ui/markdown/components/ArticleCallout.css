@@ -1,0 +1,101 @@
+
+/* ========================================
+   Markdown Callouts
+   ======================================== */
+
+.article-callout {
+  --callout-accent: #0284c7;
+
+  margin: 24px 0;
+  padding: 18px 20px;
+
+  border: 1px solid color-mix(
+    in srgb,
+    var(--callout-accent) 35%,
+    transparent
+  );
+
+  border-left: 4px solid var(--callout-accent);
+  border-radius: 10px;
+
+  background: color-mix(
+    in srgb,
+    var(--callout-accent) 8%,
+    transparent
+  );
+
+  color: inherit;
+}
+
+/* На заметку */
+.article-callout--note {
+  --callout-accent: #0284c7;
+}
+
+/* Предупреждение */
+.article-callout--warning {
+  --callout-accent: #d97706;
+}
+
+/* Пример / дополнительная информация */
+.article-callout--smart {
+  --callout-accent: #7c3aed;
+}
+
+/* Заголовок блока */
+.article-callout__header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 12px;
+}
+
+.article-callout__icon {
+  flex-shrink: 0;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.article-callout__title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Содержимое блока */
+.article-callout__content {
+  min-width: 0;
+  line-height: 1.7;
+}
+
+.article-callout__content > :first-child {
+  margin-top: 0;
+}
+
+.article-callout__content > :last-child {
+  margin-bottom: 0;
+}
+
+/* Длинные блоки кода */
+.article-callout pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Таблицы и изображения */
+.article-callout img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .article-callout {
+    margin: 18px 0;
+    padding: 14px 16px;
+  }
+
+  .article-callout__title {
+    font-size: 15px;
+  }
+}

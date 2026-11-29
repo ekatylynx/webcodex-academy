@@ -1,0 +1,43 @@
+.favorites-page {
+  max-width: 960px;
+}
+
+.favorites-page section {
+  margin-top: 32px;
+}
+
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.favorite-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px;
+  background: #191d27;
+  border: 1px solid #303644;
+  border-radius: 10px;
+}
+
+.favorite-item button {
+  padding: 8px 12px;
+  border: 1px solid #465064;
+  border-radius: 6px;
+  background: transparent;
+  color: #e5e7eb;
+  cursor: pointer;
+}
+
+.favorite-item button:hover:not(:disabled) {
+  border-color: #f87171;
+  color: #f87171;
+}
+
+.favorite-item button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

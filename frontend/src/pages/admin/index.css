@@ -1,0 +1,143 @@
+
+.admin-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.admin-nav,
+.admin-toolbar,
+.admin-form-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.admin-nav {
+  margin: 20px 0 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #303644;
+}
+
+.admin-nav a {
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.admin-nav a.active {
+  background: #252b38;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+  max-width: 850px;
+  margin: 24px 0;
+}
+
+.admin-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea,
+.admin-toolbar select,
+.admin-category-panel input {
+  min-width: 0;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #465064;
+  border-radius: 8px;
+  background: #191d27;
+  color: #e5e7eb;
+  font: inherit;
+}
+
+.admin-form button,
+.admin-toolbar button,
+.admin-category-panel button {
+  padding: 10px 14px;
+  border: 1px solid #465064;
+  border-radius: 8px;
+  background: #252b38;
+  color: #fff;
+  cursor: pointer;
+}
+
+.admin-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-form label:has(input[type="checkbox"]),
+.admin-checkbox {
+  flex-direction: row;
+  align-items: center;
+}
+
+.admin-form input[type="checkbox"],
+.admin-options input[type="checkbox"],
+.admin-options input[type="radio"] {
+  width: auto;
+}
+
+.admin-markdown-editor {
+  min-height: 400px;
+  font-family: monospace !important;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.admin-preview,
+.admin-fieldset,
+.admin-category-panel {
+  padding: 20px;
+  border: 1px solid #303644;
+  border-radius: 12px;
+}
+
+.admin-fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.admin-option-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.admin-option-row input[type="radio"],
+.admin-option-row input[type="checkbox"] {
+  flex-shrink: 0;
+}
+
+.admin-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-category-panel {
+  margin: 24px 0;
+}
+
+@media (max-width: 768px) {
+  .admin-form-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-option-row {
+    gap: 8px;
+  }
+}

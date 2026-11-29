@@ -1,0 +1,57 @@
+.catalog-page {
+  max-width: 900px;
+  width: 900px;
+}
+
+.catalog-content {
+  max-width: 800px;
+  margin-top: 32px;
+}
+
+.chapter h4 {
+  margin-bottom: 8px;
+}
+
+.chapter ul {
+  margin-top: 8px;
+  list-style: none;
+}
+
+.chapter li {
+  margin: 8px 0;
+}
+
+.progress-summary {
+  margin: 24px 0 32px;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.progress-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.progress-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.progress-stats strong {
+  font-size: 24px;
+}
+
+.progress-stats span {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.progress-summary progress {
+  width: 100%;
+  height: 10px;
+  accent-color: #16a34a;
+}

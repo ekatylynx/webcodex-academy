@@ -1,0 +1,169 @@
+.user-menu-trigger,
+.user-menu-placeholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.user-menu-trigger {
+  padding: 0;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.user-menu-trigger:hover,
+.user-menu-trigger[data-state="open"] {
+  background: var(--color-surface-hover);
+  border-color: var(--color-border-strong);
+}
+
+.user-menu-trigger:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.user-menu-avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.user-menu-initial {
+  font-size: 18px;
+  font-weight: 600;
+  user-select: none;
+  display: block;
+}
+
+.user-menu-placeholder {
+  background: var(--color-surface-muted);
+}
+
+.user-menu-wrapper {
+  margin-top: 20px;
+  min-width: 170px;
+  width: 170px;
+  background-color: var(--color-code-bg2);
+  border: 1px solid var(--color-border);
+}
+
+.user-menu-content {
+  z-index: var(--z-dropdown, 1000);
+
+  box-sizing: border-box;
+  width: 240px;
+  max-width: calc(100vw - 24px);
+  max-height: var(--radix-dropdown-menu-content-available-height);
+  overflow-y: auto;
+
+  padding: 6px;
+  border: 1px solid var(--color-border);
+  /* border-radius: var(--radius-lg); */
+
+  /* background: red; */
+  color: var(--color-text);
+  box-shadow: 0 12px 36px rgb(0 0 0 / 22%);
+
+  transform-origin:
+    var(--radix-dropdown-menu-content-transform-origin);
+}
+
+.user-menu-content[data-state="open"] {
+  animation: user-menu-appear 150ms ease-out;
+}
+
+.user-menu-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px;
+  /* background-color: green; */
+}
+
+.user-menu-name,
+.user-menu-email {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.user-menu-name {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.user-menu-email {
+  color: var(--color-text-muted);
+  font-size: var(--text-size-sm);
+}
+
+.user-menu-separator {
+  height: 1px;
+  margin: 4px 0;
+  background: var(--color-border);
+}
+
+.user-menu-item {
+  display: flex;
+  align-items: center;
+
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 8px 10px;
+  /* border-radius: var(--radius-sm); */
+
+  /* background-color: blueviolet; */
+
+  color: var(--color-text);
+  font-size: var(--text-size-sm);
+  text-decoration: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.user-menu-button {
+  width: 100%;
+  border: none;
+}
+
+/* Radix выставляет атрибут и при наведении,
+   и при перемещении по пунктам с клавиатуры. */
+.user-menu-item[data-highlighted] {
+  background: var(--color-surface-hover);
+  color: var(--color-text-hover);
+}
+
+@keyframes user-menu-appear {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .user-menu-trigger {
+    transition: none;
+  }
+
+  .user-menu-content[data-state="open"] {
+    animation: none;
+  }
+}

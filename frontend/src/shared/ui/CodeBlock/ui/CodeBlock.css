@@ -1,0 +1,48 @@
+.code-block {
+  margin: 20px 0;
+  border: 2px solid var(--color-code-border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.code-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  background: var(--color-code-header);
+  border-bottom: 2px solid var(--color-code-border);
+  color: #a8b0c0;
+  font-size: 12px;
+}
+
+.code-toolbar button {
+  cursor: pointer;
+  padding: 5px 10px;
+  background: transparent;
+  border: 1px solid #465064;
+  border-radius: 6px;
+  color: var(--color-text-article);
+  /* font: inherit; */
+  font-size: 14px;
+}
+
+.code-toolbar button:hover {
+  background: var(--color-code-btn-hover);
+}
+
+.code-highlight pre,
+.code-block > pre {
+  margin: 0;
+  padding: 18px;
+  overflow-x: auto;
+  border-radius: 0;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+.code-lang {
+  font-size: 16px;
+  color: var(--color-text-article);
+}

@@ -1,0 +1,207 @@
+/* Кнопка всегда видна на странице статьи. */
+.academy-ai-fab {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 70;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 999px;
+  background: var(--color-code-bg);
+  color: var(--color-text-primary);
+  box-shadow: 0 8px 25px #0002;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Тулбар появляется только после выделения текста внутри статьи. */
+.academy-ai-selection-menu {
+  position: fixed;
+  z-index: 100;
+  display: flex;
+  width: min(350px, calc(100vw - 16px));
+  gap: 4px;
+  padding: 5px;
+  border: 1px solid #ddd5;
+  border-radius: 12px;
+  background: #202434;
+  box-shadow: 0 10px 32px #0003;
+}
+
+.academy-ai-selection-menu button {
+  flex: 1;
+  padding: 9px 5px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.academy-ai-selection-menu button:hover,
+.academy-ai-selection-menu button:focus-visible {
+  background: #ffffff22;
+}
+
+.academy-ai-panel {
+  position: fixed;
+  z-index: 90;
+  right: 20px;
+  bottom: 78px;
+  display: flex;
+  flex-direction: column;
+  width: min(410px, calc(100vw - 32px));
+  height: min(610px, calc(100dvh - 110px));
+  min-height: 270px;
+  border: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+  border-radius: 18px;
+  color: var(--ai-panel-fg, inherit);
+  box-shadow: 0 18px 55px #0003;
+  overflow: hidden;
+  background-color: var(--color-code-bg);
+}
+
+.academy-ai-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.academy-ai-panel-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.academy-ai-header-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.academy-ai-header-actions button {
+  padding: 5px 8px;
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  border-radius: 7px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.academy-ai-messages {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+  padding: 16px;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+}
+
+.academy-ai-message {
+  padding: 11px 13px;
+  border: 1px solid color-mix(in srgb, currentColor 11%, transparent);
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.academy-ai-message--user {
+  margin-left: 20px;
+  background: color-mix(in srgb, #3b82f6 10%, transparent);
+}
+
+.academy-ai-message--assistant {
+  margin-right: 10px;
+  background: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+.academy-ai-message-author {
+  margin-bottom: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+.academy-ai-user-text {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.academy-ai-markdown > :first-child { margin-top: 0; }
+.academy-ai-markdown > :last-child { margin-bottom: 0; }
+.academy-ai-markdown pre {
+  max-width: 100%;
+  padding: 10px;
+  border-radius: 7px;
+  overflow-x: auto;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+}
+.academy-ai-markdown code { overflow-wrap: anywhere; }
+
+.academy-ai-hint { margin: 0; font-size: 14px; opacity: 0.65; }
+.academy-ai-error {
+  margin: 0;
+  padding: 8px 16px;
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+.academy-ai-composer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 16px 16px;
+  border-top: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.academy-ai-composer label { font-size: 12px; font-weight: 600; }
+.academy-ai-composer textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px;
+  border: 1px solid color-mix(in srgb, currentColor 23%, transparent);
+  border-radius: 9px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  resize: vertical;
+}
+
+.academy-ai-composer button {
+  align-self: flex-end;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.academy-ai-composer button:disabled,
+.academy-ai-header-actions button:disabled,
+.academy-ai-selection-menu button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .academy-ai-panel {
+    right: 8px;
+    bottom: 72px;
+    width: calc(100vw - 16px);
+    height: min(75dvh, 610px);
+  }
+  .academy-ai-fab { right: 10px; bottom: 10px; }
+}

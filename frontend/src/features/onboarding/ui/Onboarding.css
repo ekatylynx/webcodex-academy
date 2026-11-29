@@ -1,0 +1,81 @@
+.academy-onboarding {
+  width: min(100% - 32px, 720px);
+  margin: 0 auto;
+  padding: 48px 0 80px;
+}
+
+.academy-onboarding h1 {
+  margin: 0 0 12px;
+  font-size: clamp(26px, 4vw, 36px);
+}
+
+.academy-onboarding__intro {
+  margin: 0 0 32px;
+  line-height: 1.6;
+  opacity: 0.8;
+}
+
+.academy-onboarding__group {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  margin: 0 0 30px;
+  padding: 0;
+  border: 0;
+}
+
+.academy-onboarding__group legend {
+  margin-bottom: 14px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.academy-onboarding__choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.academy-onboarding__choice:has(input:checked) {
+  border-color: #2563eb;
+  background: color-mix(in srgb, #2563eb 8%, transparent);
+}
+
+.academy-onboarding__choice:has(input:focus-visible) {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.academy-onboarding__choice input {
+  margin-top: 4px;
+  accent-color: #2563eb;
+}
+
+.academy-onboarding__choice span {
+  display: grid;
+  gap: 5px;
+}
+
+.academy-onboarding__choice small {
+  opacity: 0.75;
+  line-height: 1.4;
+}
+
+.academy-onboarding__submit {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.academy-onboarding__submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

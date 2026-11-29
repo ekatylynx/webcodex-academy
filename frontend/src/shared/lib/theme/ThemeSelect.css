@@ -1,0 +1,82 @@
+
+.theme-button {
+  position: relative;
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+  padding: 0;
+
+  background: transparent;
+  color: var(--color-text);
+
+  border: none;
+  border-radius: var(--radius-md);
+
+  cursor: pointer;
+
+  transition: background-color 0.2s ease;
+  margin-left: 15px;
+}
+
+.theme-button:hover {
+  background: var(--color-surface-hover);
+}
+
+.theme-button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* Общие стили иконок */
+.theme-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  width: 24px;
+  height: 24px;
+
+  opacity: 0;
+  pointer-events: none;
+
+  transition:
+    opacity 0.25s ease,
+    transform 0.35s ease;
+}
+
+/* Начальное состояние луны */
+.theme-moon {
+  transform:
+    translate(-50%, -50%)
+    rotate(-90deg)
+    scale(0.5);
+}
+
+/* Начальное состояние солнца */
+.theme-sun {
+  transform:
+    translate(-50%, -50%)
+    rotate(90deg)
+    scale(0.5);
+}
+
+/* Активная иконка */
+.theme-button[data-theme="dark"] .theme-moon,
+.theme-button[data-theme="light"] .theme-sun {
+  opacity: 1;
+
+  transform:
+    translate(-50%, -50%)
+    rotate(0deg)
+    scale(1);
+}
+
+/* Отключение анимации по настройкам ОС */
+@media (prefers-reduced-motion: reduce) {
+  .theme-button,
+  .theme-icon {
+    transition: none;
+  }
+}

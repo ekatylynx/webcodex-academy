@@ -1,0 +1,93 @@
+/* Semantic design tokens. Default: light theme. */
+:root {
+  color-scheme: light;
+
+  --color-bg: #f7f9fc;
+  --color-bg-explanation: #cfe5ff;
+  --color-surface: #ffffff;
+  --color-text-primary: #000;
+  --color-text-primary-reverse: #fff;
+  --color-text-primary-hover: #51565d;
+  --color-text-hover: #044c9f;
+  --color-text-success: #065b29;
+  --color-text-error: #d31232;
+  --color-bg-selected: #ced3ff;
+  /* --color-bg-btn:  */
+  --color-surface-muted: #edf2fa;
+  --color-surface-hover: #e8efff;
+  --color-bg-hover: #aeaeae;
+  --color-code-bg: #eef2f9;
+  --color-code-bg2: #EDEEF0;
+  --color-code-header: #fff;
+  --color-code-btn-hover: #EDEEF0;
+  --color-badge-bg: rgba(0,0,0,.05);
+  --color-code-border: #c3c7cb;
+  --color-accent-text: #d9d9d9;
+  --color-text: #1c2433;
+  --color-text-muted: #526178;
+  --color-text-article: rgb(0, 0, 0);
+  --color-link: #2055ba;
+  --color-link-hover: #173f91;
+  --color-border: #d5dce7;
+  --color-border-strong: #bdc8d8;
+  --color-accent: #285bd6;
+  --color-focus: #285bd6;
+  --color-accent-text-header: #a4cefe;
+  --color-bg-fav-btn: #d9d9d9;
+  --color-text-fav: #666;
+
+  --page-background: linear-gradient(165deg, #edf3ff, #f8faff 42%, #f7f9fc);
+
+  --header-height: 64px;
+  --content-max-width: 1440px;
+  --reader-max-width: 960px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --text-size-normal: 17px;
+  --text-size-sm: 14px;
+  --text-size-h1: 51px;
+  --text-size-h2: 32px;
+  --text-size-h3: 25px;
+  --text-size-h4: 17px;
+}
+
+/* The JS startup script resolves system/light/dark to a concrete data-theme. */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #1b1b1d;
+  --color-bg-explanation: #123864;
+  --color-text-primary: #fff;
+  --color-text-primary-reverse: #000;
+  --color-text-primary-hover: #c3c7cb;
+  --color-text-hover: #a4cefe;
+  --color-bg-hover: #343A3F;
+  --color-text-success: #70eba3;
+  --color-text-error: #fc7d92;
+  --color-bg-selected: #333ea0;
+  --color-surface: #191d27;
+  --color-surface-muted: #252b38;
+  --color-surface-hover: #303b51;
+  --color-code-bg: #1c2230;
+  --color-code-bg2: #24292E;
+  --color-code-header: #1b1b1d;
+  --color-code-border: #303644;
+  --color-code-btn-hover: #24292E;
+  --color-badge-bg: #242526;
+  --color-accent-text: #252b38;
+  --color-text: #e5e7eb;
+  --color-text-muted: #aeb6c5;
+  --color-text-article: rgb(196, 201, 206);
+  --color-link: #9bbcff;
+  --color-link-hover: #c3d4ff;
+  --color-border: #303644;
+  --color-border-strong: #465064;
+  --color-accent: #769aff;
+  --color-focus: #9bbcff;
+  --color-accent-text-header: #044c9f;
+  --color-bg-fav-btn: #24292E;
+  --color-text-fav: #facc15;
+
+  --page-background: linear-gradient(165deg, #1a2440, #151a22 38%, #131619);
+}

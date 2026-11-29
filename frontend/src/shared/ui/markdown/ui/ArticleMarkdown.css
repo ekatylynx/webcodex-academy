@@ -1,0 +1,103 @@
+.markdown-content {
+  overflow-wrap: anywhere;
+}
+
+.markdown-content p, h2, h3 {
+  color: var(--color-text-article);
+}
+
+.markdown-content h2,
+.markdown-content h3 {
+  scroll-margin-top: 24px;
+}
+
+.markdown-content h1 {
+  font-size: var(--text-size-h2);
+  font-weight: bold;
+  margin-bottom: 21px;
+  margin-top: 42px;
+}
+.markdown-content h2 {
+  font-size: var(--text-size-h3);
+  font-weight: bold;
+  margin-bottom: 21px;
+  margin-top: 31px;
+  line-height: 41px;
+}
+
+.markdown-content h3 {
+  font-size: var(--text-size-h4);
+  font-weight: bold;
+  line-height: 21px;
+  margin-bottom: 21px;
+  margin-top: 26px;
+}
+
+.markdown-content p {
+  font-size: var(--text-size-normal);
+  font-weight: 400;
+  line-height: 28px;
+  margin-bottom: 21px;
+  margin-top: 0;
+}
+
+.markdown-content pre {
+  padding: 20px;
+  /* border-radius: 8px; */
+  background: var(--color-code-bg2);
+  overflow-x: auto;
+}
+
+.markdown-content code {
+  font-family: Consolas, "Fira Code", "JetBrains Mono", Menlo, Monaco, monospace;
+  overflow-wrap: break-word;
+  /* background-color: #606770; */
+}
+
+.markdown-content :not(pre) > code {
+  background: var(--color-accent-text);
+  padding: 2px 5px;
+  border-radius: 4px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+/* ПРАВИЛЬНО: применяем nowrap только для инлайн-кода */
+.markdown-content code:not(pre code) {
+  white-space: nowrap;
+  display: inline-block;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+/* Для блоков кода (внутри pre) разрешаем переносы и скролл */
+.markdown-content pre,
+.markdown-content pre code {
+  white-space: pre;
+  overflow-x: auto;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+.markdown-content img {
+  max-width: 100%;
+}
+
+.markdown-content table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.markdown-content th,
+.markdown-content td {
+  border: 1px solid #404654;
+  padding: 8px 12px;
+}
+
+.markdown-content blockquote {
+  border-left: 3px solid #769aff;
+  padding-left: 16px;
+  color: #9ca3af;
+}
